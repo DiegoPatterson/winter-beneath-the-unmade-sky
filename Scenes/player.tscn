@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dsc172qvc2a14"]
+
+[ext_resource type="SpriteFrames" uid="uid://cleg28eveamvr" path="res://Sprites/Player/Fishing_Sprite.resCast.res" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://d1k3gcpp6hq7p" path="res://Scripts/Player.gd" id="2_i3pqv"]
+
+[sub_resource type="Animation" id="Animation_onrkg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_hqtel"]
+resource_name = "cast"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4]
+}
+
+[sub_resource type="Animation" id="Animation_i3pqv"]
+resource_name = "idle"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 4]
+}
+
+[sub_resource type="Animation" id="Animation_sweqy"]
+resource_name = "reel"
+length = 0.23333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 4, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hqtel"]
+_data = {
+&"RESET": SubResource("Animation_onrkg"),
+&"cast": SubResource("Animation_hqtel"),
+&"idle": SubResource("Animation_i3pqv"),
+&"reel": SubResource("Animation_sweqy")
+}
+
+[node name="Player" type="AnimatedSprite2D" unique_id=1171274497]
+sprite_frames = ExtResource("1_onrkg")
+script = ExtResource("2_i3pqv")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=884846740]
+libraries/ = SubResource("AnimationLibrary_hqtel")
+
+[node name="ExclamationMark" type="Label" parent="." unique_id=583451627]
+visible = false
+offset_left = 24.0
+offset_top = -73.0
+offset_right = 38.0
+offset_bottom = -6.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "!"

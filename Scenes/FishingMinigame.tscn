@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dv05tdbbynwa6"]
+
+[ext_resource type="Script" uid="uid://ca8ry1dj0qjyd" path="res://Scripts/FishingMinigame.gd" id="1_ucymg"]
+
+[node name="FishingMinigame_tscn" type="Control" unique_id=804850235]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ucymg")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1281627761]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 3.0
+offset_right = 901.0
+offset_bottom = 55.0
+color = Color(0.039215688, 0.039215688, 0.11764706, 0.8627451)
+
+[node name="FishingBarBackground" type="ColorRect" parent="." unique_id=1953509243]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 500.0
+color = Color(0.15686275, 0.15686275, 0.15686275, 1)
+
+[node name="PlayerBar" type="ColorRect" parent="." unique_id=874334751]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 100.0
+color = Color(0.3137255, 0.78431374, 0.3137255, 1)
+
+[node name="FishIndicator" type="ColorRect" parent="." unique_id=929963858]
+layout_mode = 0
+offset_right = 30.0
+offset_bottom = 30.0
+color = Color(1, 0.5882353, 0.19607843, 1)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1356643351]
+layout_mode = 0
+offset_left = 597.0
+offset_top = -2.0
+offset_right = 601.0
+offset_bottom = 25.0
+
+[node name="ProgressLabel" type="Label" parent="." unique_id=1514020277]
+layout_mode = 0
+offset_left = 1036.0
+offset_top = 468.0
+offset_right = 1076.0
+offset_bottom = 494.0
+text = "0%"
+
+[node name="InstructionLabel" type="Label" parent="." unique_id=1590336381]
+layout_mode = 0
+offset_left = 433.0
+offset_top = 34.0
+offset_right = 766.0
+offset_bottom = 57.0
+text = "Hold CLICK or SPACE to move green bar up!"

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dj48bq6oustj1"]
+
+[ext_resource type="Script" uid="uid://dnsm6oeri7q4p" path="res://Scripts/FishingCollection.gd" id="1_crfaa"]
+
+[node name="FishingCollection" type="Control" unique_id=761446221]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_crfaa")
+
+[node name="Background" type="ColorRect" parent="." unique_id=132197682]
+layout_mode = 0
+offset_right = 335.0
+offset_bottom = 471.0
+color = Color(0.05882353, 0.05882353, 0.11764706, 1)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1315149697]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+text = "Fish Collection"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1278980520]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 48.0
+offset_right = 335.0
+offset_bottom = 470.0
+pivot_offset = Vector2(80, -80)
+pivot_offset_ratio = Vector2(20, -20)
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=1168987165]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 4
+
+[node name="CloseButton" type="Button" parent="." unique_id=35545690]
+layout_mode = 0
+offset_left = 278.0
+offset_top = 10.0
+offset_right = 328.0
+offset_bottom = 41.0
+pivot_offset = Vector2(-50, -50)
+pivot_offset_ratio = Vector2(50, -10)
+text = "Close"
+
+[connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]

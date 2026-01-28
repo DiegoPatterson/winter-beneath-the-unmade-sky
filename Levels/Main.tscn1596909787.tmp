@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://djg1ot4bglj1a"]
+
+[ext_resource type="Script" uid="uid://dtrsmutixf4px" path="res://Levels/Main.gd" id="1_1q67n"]
+[ext_resource type="Texture2D" uid="uid://07vkjrsl4jcd" path="res://Sprites/Backdrop.png" id="1_a22an"]
+[ext_resource type="PackedScene" uid="uid://dsc172qvc2a14" path="res://Scenes/player.tscn" id="2_vbwdf"]
+[ext_resource type="Texture2D" uid="uid://cq0d5sapg0fpe" path="res://Sprites/Foreground.png" id="3_h1khe"]
+
+[node name="Node2D" type="Node2D" unique_id=198861535]
+script = ExtResource("1_1q67n")
+
+[node name="Backdrop" type="Sprite2D" parent="." unique_id=2000931104]
+position = Vector2(576, 365.5)
+scale = Vector2(0.74999994, 0.7138672)
+texture = ExtResource("1_a22an")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=978879773]
+position = Vector2(576, 324)
+
+[node name="Player" parent="." unique_id=1171274497 instance=ExtResource("2_vbwdf")]
+position = Vector2(744.00006, 399)
+scale = Vector2(2.5, 2.5)
+
+[node name="Foreground" type="Sprite2D" parent="." unique_id=606095769]
+position = Vector2(575.4754, 586.37506)
+scale = Vector2(0.74938095, 0.6926234)
+texture = ExtResource("3_h1khe")

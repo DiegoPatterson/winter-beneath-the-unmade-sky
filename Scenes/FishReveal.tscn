@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bmfoedhnl6mht"]
+
+[ext_resource type="Script" uid="uid://5khq6pxuf5wh" path="res://Scripts/FishReveal.gd" id="1_uxqpr"]
+
+[node name="FishReveal" type="Control" unique_id=273054535]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_uxqpr")
+
+[node name="Background" type="ColorRect" parent="." unique_id=2049505171]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 1, 0)
+
+[node name="FishSprite" type="TextureRect" parent="." unique_id=1219155199]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FishNameLabel" type="Label" parent="." unique_id=401332057]
+layout_mode = 0
+offset_top = 350.0
+offset_right = 40.0
+offset_bottom = 373.0
+
+[node name="ZodiacLabel" type="Label" parent="." unique_id=1677014919]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 164.0
+offset_right = 41.0
+offset_bottom = 187.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1313228005]
